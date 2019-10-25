@@ -1,0 +1,1 @@
+**GenericPacket** is the base class for all other APRS packet types. It is not intended to be used directly.
